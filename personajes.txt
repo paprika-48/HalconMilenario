@@ -1,1 +1,6 @@
 PERSONAJES
+
+
+C3P0
+R2D2
+Roger Roger
